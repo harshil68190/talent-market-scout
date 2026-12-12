@@ -35,6 +35,6 @@ def structured(schema, messages, attempts: int = 2):
                 if out is None:
                     raise ValueError("empty structured output")
                 return out
-            except Exception as e:  # validation errors, API errors, etc.
+            except Exception as e:  
                 last = e
     raise RuntimeError(f"Structured output failed for {schema.__name__}: {last}") from last

@@ -68,7 +68,6 @@ def plan_search(state):
     planned_country = str(plan.country or "").lower().strip()
     country = requested_country if requested_country in S.CURRENCY else planned_country
     if country not in S.CURRENCY:
-        # Do not silently send a location to the US endpoint or report USD for another market.
         return {
             "search_plan": {"title_variants": [], "where": req.get("location", ""),
                             "country": "", "max_days_old": plan.max_days_old,

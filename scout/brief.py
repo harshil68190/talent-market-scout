@@ -27,8 +27,6 @@ def _evidence_for(insight, stats: dict):
 
     if insight.category == "skills":
         matches = _skill_matches(statement, stats.get("skills", []))
-        # A statement about multiple skills needs a joint co-occurrence calculation; do not
-        # pretend the individual skill counts prove that all skills appeared together.
         if len(matches) != 1:
             return None
         return matches[0]["postings"], stats.get("n_analysed", 0)
@@ -54,7 +52,6 @@ def _evidence_for(insight, stats: dict):
         if any(term in text for term in ("posting", "job", "opening", "employer", "demand", "hiring")):
             return n_postings, n_postings
 
-    # General/other claims are not countable from the current evidence schema.
     return None
 
 
@@ -114,8 +111,6 @@ def assemble_brief(draft: BriefDraft, stats: dict, req: dict, notes: list[str]) 
         if len(insights) >= 6:
             break
 
-    # Ensure the brief still covers the core measurable dimensions if the LLM produced
-    # unsupported or unquantifiable statements in those categories.
     for baseline in _deterministic_insights(stats):
         if baseline.category not in categories and len(insights) < 6:
             insights.append(baseline)

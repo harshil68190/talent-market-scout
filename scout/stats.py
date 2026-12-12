@@ -66,7 +66,7 @@ def annual_pay(p: dict):
     if not vals:
         return None
     mid = sum(vals) / len(vals)
-    return mid * 2080 if mid < 500 else mid  # values <500 are treated as hourly rates
+    return mid * 2080 if mid < 500 else mid 
 
 
 def _quartiles(v):
@@ -92,7 +92,6 @@ def compute_stats(postings: list[dict], extractions: list[dict], country: str) -
 
     emp = Counter(p.get("company", "") for p in postings if p.get("company"))
 
-    # Keep disclosure coverage separate from the filtered sample used for salary statistics.
     disclosed_pays = [x for x in (annual_pay(p) for p in postings) if x is not None]
     pays = list(disclosed_pays)
     dropped = 0
@@ -112,7 +111,6 @@ def compute_stats(postings: list[dict], extractions: list[dict], country: str) -
         p25, p50, p75 = _quartiles(pays)
         salary.update(p25=round(p25), median=round(p50), p75=round(p75))
 
-    # Skills are counted once per posting, after aliases are canonicalised.
     by_id: dict[str, set] = {}
     display: dict[str, str] = {}
     for e in extractions:
