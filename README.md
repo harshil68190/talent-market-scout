@@ -56,7 +56,7 @@ Each run saves `brief.json`, `brief.md` and `questions.json` (the clarifying Q&A
 - `MemorySaver` is in-memory: paused runs are lost if the process restarts (swap in a SQLite/Postgres checkpointer for production).
 
 ## Sample runs required for submission
-The repository includes reproducible commands, but sample output files must be generated using your own working LLM and Adzuna credentials. Do not submit invented or fixture-based market numbers as real job-market evidence:
+Two sample runs generated using live Adzuna job data are included in the samples/ directory. The clear request demonstrates the direct execution path, while the ambiguous request demonstrates human-in-the-loop clarification and resumption. Market figures represent snapshots from the execution dates and may change over time.
 
 ```bash
 python run_cli.py "Data Analyst, Bangalore" --out samples/clear_request

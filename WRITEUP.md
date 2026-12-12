@@ -9,7 +9,7 @@ Key choice: the LLM does what it is good at (parsing intent, choosing tool calls
 ## Human-in-the-loop
 Pause 1 is in `clarify`: `interrupt({"questions": [...]})` suspends the run and the MemorySaver checkpoints the state under the thread id. The caller resumes with `Command(resume=[answers])` on the same thread; the node re-executes from its start (so it has no side effects before the interrupt), records the Q&A and loops back to `assess_request`, which re-checks the request. A cap of 2 rounds prevents endless questioning; after that the agent proceeds on stated assumptions. Pause 2 (`approve_plan`, optional) lets the user approve or edit the search plan, validated against the `SearchPlan` schema.
 
-## Failure modes (honest)
+## Failure modes 
 - **Skill undercounting**: the API truncates descriptions, so skill shares are lower bounds and may favour skills mentioned early.
 - **Relevance filter is crude**: a title token/fuzzy match drops legitimate alternative titles and can keep loosely related ones; "relevant" counts are therefore approximate.
 - **Salary**: mostly undisclosed in some markets; the hourly/annual heuristic (below 500 = hourly) can misclassify unusual currencies; monthly pay is not handled. Disclosure coverage includes all employer-disclosed values, while the median and quartiles use the post-outlier sample.
