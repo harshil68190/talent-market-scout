@@ -1,0 +1,188 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country": "in",
+    "seniority": "",
+    "work_mode": "",
+    "currency": ""
+  },
+  "summary": "Bangalore shows strong hiring momentum for Data Analysts with 85 analyzed postings, 80.0% of which were posted in the last 14 days. Multiple global tech and finance organizations are hiring across a distributed market where the top three employers account for only 12.9% of openings. Compensation transparency is very low, with only 3.5% of listings disclosing salary figures.",
+  "insights": [
+    {
+      "statement": "Hiring activity is brisk and recent, with 68 of the 85 postings published within the last 14 days and a median posting age of 8 days.",
+      "category": "demand",
+      "evidence_count": 68,
+      "confidence": "High"
+    },
+    {
+      "statement": "The hiring landscape is fragmented, with leading employers JPMorganChase and ABB listing 4 roles each and the top 3 employers holding 11 postings combined.",
+      "category": "demand",
+      "evidence_count": 11,
+      "confidence": "Medium"
+    },
+    {
+      "statement": "Salary disclosure is minimal with only 3 postings sharing compensation, reporting an annual median of INR 1600000.",
+      "category": "compensation",
+      "evidence_count": 3,
+      "confidence": "Low"
+    },
+    {
+      "statement": "Reporting was the most frequently extracted skill, appearing in 10 of 85 analysed postings.",
+      "category": "skills",
+      "evidence_count": 10,
+      "confidence": "Medium"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "Insufficient disclosed pay data (3 postings state pay; 3 retained after outlier filtering)",
+    "top_skills": [
+      "Reporting",
+      "Analytics",
+      "SQL",
+      "Data Validation",
+      "Data Modeling"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "High hiring velocity with 80.0% of roles posted in the last 14 days across multiple competing multinationals.",
+  "hiring_outlook_assessable": true,
+  "run_notes": [
+    "Assumption: Bangalore refers to Bengaluru, India (country code 'in').",
+    "Assumption: All seniority levels and work modes are acceptable as none were specified.",
+    "Fetch attempt 1: 98 raw results, 85 unique relevant postings in total (6 dropped as irrelevant).",
+    "Salaries use only employer-disclosed pay (Adzuna's predicted salaries excluded); hourly rates annualised at 2080h. Disclosure coverage counts all employer-disclosed values, while salary percentiles exclude detected outliers. Descriptions are truncated by the API, so skill counts are lower bounds."
+  ],
+  "evidence": {
+    "n_postings": 85,
+    "n_analysed": 85,
+    "median_age_days": 8,
+    "n_recent_14d": 68,
+    "pct_last_14d": 80.0,
+    "top_employers": [
+      {
+        "employer": "JPMorganChase",
+        "postings": 4
+      },
+      {
+        "employer": "ABB",
+        "postings": 4
+      },
+      {
+        "employer": "TE Connectivity",
+        "postings": 3
+      },
+      {
+        "employer": "Eurofins GSC IT DC",
+        "postings": 3
+      },
+      {
+        "employer": "Finastra Technology",
+        "postings": 3
+      },
+      {
+        "employer": "Goldman Sachs",
+        "postings": 3
+      },
+      {
+        "employer": "BlackRock",
+        "postings": 2
+      },
+      {
+        "employer": "Smiths Detection",
+        "postings": 2
+      }
+    ],
+    "top3_employer_postings": 11,
+    "top3_employer_share_pct": 12.9,
+    "salary": {
+      "currency": "INR",
+      "period": "annual",
+      "n_disclosed": 3,
+      "n_used": 3,
+      "pct_disclosed": 3.5,
+      "outliers_dropped": 0,
+      "p25": 1525000,
+      "median": 1600000,
+      "p75": 1775000
+    },
+    "skills": [
+      {
+        "skill": "Reporting",
+        "postings": 10,
+        "pct": 11.8
+      },
+      {
+        "skill": "Analytics",
+        "postings": 8,
+        "pct": 9.4
+      },
+      {
+        "skill": "SQL",
+        "postings": 6,
+        "pct": 7.1
+      },
+      {
+        "skill": "Data Validation",
+        "postings": 6,
+        "pct": 7.1
+      },
+      {
+        "skill": "Data Analytics",
+        "postings": 5,
+        "pct": 5.9
+      },
+      {
+        "skill": "Data Modeling",
+        "postings": 5,
+        "pct": 5.9
+      },
+      {
+        "skill": "Data Science",
+        "postings": 5,
+        "pct": 5.9
+      },
+      {
+        "skill": "Data Governance",
+        "postings": 5,
+        "pct": 5.9
+      },
+      {
+        "skill": "Data Quality",
+        "postings": 4,
+        "pct": 4.7
+      },
+      {
+        "skill": "Artificial Intelligence",
+        "postings": 4,
+        "pct": 4.7
+      },
+      {
+        "skill": "Business Intelligence",
+        "postings": 4,
+        "pct": 4.7
+      },
+      {
+        "skill": "Financial Reporting",
+        "postings": 4,
+        "pct": 4.7
+      },
+      {
+        "skill": "Data Management",
+        "postings": 3,
+        "pct": 3.5
+      },
+      {
+        "skill": "Python",
+        "postings": 3,
+        "pct": 3.5
+      },
+      {
+        "skill": "Data Pipelines",
+        "postings": 3,
+        "pct": 3.5
+      }
+    ]
+  }
+}

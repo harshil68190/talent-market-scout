@@ -1,0 +1,189 @@
+{
+  "request": {
+    "role": "Software Engineer",
+    "location": "Texas",
+    "country": "us",
+    "seniority": "",
+    "work_mode": "",
+    "currency": "USD"
+  },
+  "summary": "The talent market for Software Engineers in Texas shows strong recent hiring activity, with all 149 analyzed postings published within the last 14 days and a median posting age of 1 day. However, compensation transparency is relatively low, with only 35.6% of postings disclosing salary details. Employers seeking candidates in this competitive landscape should benchmark against a median salary of $140,000.",
+  "insights": [
+    {
+      "statement": "Demand is exceptionally fresh, with 100.0% of the 149 postings published within the last 14 days and a median age of 1 day.",
+      "category": "demand",
+      "evidence_count": 149,
+      "confidence": "High"
+    },
+    {
+      "statement": "Salary visibility is limited, with only 53 of 149 postings (35.6%) disclosing pay; among those disclosed, the median annual salary is $140,000, spanning an interquartile range of $113,360 to $169,050.",
+      "category": "compensation",
+      "evidence_count": 53,
+      "confidence": "High"
+    },
+    {
+      "statement": "Full Stack Development is the most requested technical domain, featured in 21 postings (14.1%).",
+      "category": "skills",
+      "evidence_count": 21,
+      "confidence": "Medium"
+    },
+    {
+      "statement": "Hiring is dispersed across multiple companies, with top employers Pinnacle Technical Resources (8 postings), Maximus (8 postings), and JPMorgan Chase Bank, N.A. (7 postings) representing just 15.4% of all opportunities.",
+      "category": "demand",
+      "evidence_count": 8,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": "USD 113,360-169,050 per year (median 140,000; n=53)",
+    "top_skills": [
+      "Full Stack Development",
+      "Artificial Intelligence",
+      "Java",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "High fresh hiring activity across diverse enterprise employers creates stiff competition for versatile software engineering talent.",
+  "hiring_outlook_assessable": true,
+  "run_notes": [
+    "Assumption: Assumed Texas refers to the US state of Texas.",
+    "Asked: Which engineering discipline or specialization are you hiring for (e.g., Software, Mechanical, Civil, Electrical)? -> Answer: Software Engineer",
+    "Assumption: Assumed location refers to the state of Texas in the United States (country code 'us')",
+    "Assumption: Assumed standard US Dollar (USD) currency based on the location",
+    "Fetch attempt 1: 250 raw results, 149 unique relevant postings in total (46 dropped as irrelevant).",
+    "Salaries use only employer-disclosed pay (Adzuna's predicted salaries excluded); hourly rates annualised at 2080h. Disclosure coverage counts all employer-disclosed values, while salary percentiles exclude detected outliers. Descriptions are truncated by the API, so skill counts are lower bounds."
+  ],
+  "evidence": {
+    "n_postings": 149,
+    "n_analysed": 149,
+    "median_age_days": 1,
+    "n_recent_14d": 149,
+    "pct_last_14d": 100.0,
+    "top_employers": [
+      {
+        "employer": "Pinnacle Technical Resources",
+        "postings": 8
+      },
+      {
+        "employer": "Maximus",
+        "postings": 8
+      },
+      {
+        "employer": "JPMorgan Chase Bank, N.A.",
+        "postings": 7
+      },
+      {
+        "employer": "DataAnnotation",
+        "postings": 6
+      },
+      {
+        "employer": "Revature",
+        "postings": 5
+      },
+      {
+        "employer": "Capital One",
+        "postings": 5
+      },
+      {
+        "employer": "Amazon",
+        "postings": 4
+      },
+      {
+        "employer": "Oracle",
+        "postings": 4
+      }
+    ],
+    "top3_employer_postings": 23,
+    "top3_employer_share_pct": 15.4,
+    "salary": {
+      "currency": "USD",
+      "period": "annual",
+      "n_disclosed": 53,
+      "n_used": 53,
+      "pct_disclosed": 35.6,
+      "outliers_dropped": 0,
+      "p25": 113360,
+      "median": 140000,
+      "p75": 169050
+    },
+    "skills": [
+      {
+        "skill": "Full Stack Development",
+        "postings": 21,
+        "pct": 14.1
+      },
+      {
+        "skill": "Artificial Intelligence",
+        "postings": 15,
+        "pct": 10.1
+      },
+      {
+        "skill": "Java",
+        "postings": 15,
+        "pct": 10.1
+      },
+      {
+        "skill": "AWS",
+        "postings": 15,
+        "pct": 10.1
+      },
+      {
+        "skill": ".NET",
+        "postings": 11,
+        "pct": 7.4
+      },
+      {
+        "skill": "Back-End Development",
+        "postings": 10,
+        "pct": 6.7
+      },
+      {
+        "skill": "Machine Learning",
+        "postings": 9,
+        "pct": 6.0
+      },
+      {
+        "skill": "TypeScript",
+        "postings": 9,
+        "pct": 6.0
+      },
+      {
+        "skill": "Python",
+        "postings": 9,
+        "pct": 6.0
+      },
+      {
+        "skill": "REST APIs",
+        "postings": 9,
+        "pct": 6.0
+      },
+      {
+        "skill": "React",
+        "postings": 9,
+        "pct": 6.0
+      },
+      {
+        "skill": "Spring Boot",
+        "postings": 7,
+        "pct": 4.7
+      },
+      {
+        "skill": "Angular",
+        "postings": 7,
+        "pct": 4.7
+      },
+      {
+        "skill": "Cloud Computing",
+        "postings": 7,
+        "pct": 4.7
+      },
+      {
+        "skill": "Microservices",
+        "postings": 6,
+        "pct": 4.0
+      }
+    ]
+  }
+}
